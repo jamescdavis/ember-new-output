@@ -1,0 +1,19 @@
+<div
+  style="border: 1px solid blue; padding: 5px;"
+  {{did-insert this.scheduleCheckVideo}}
+  {{did-update this.scheduleCheckVideo @productId}}
+>
+  layout-wrapper<br><br>
+
+  &lt;head&gt;<br>
+  <div style="font-weight: bold">
+    {{#if this.hasVideo}}
+      &nbsp;&nbsp;include video CSS & JS
+    {{else}}
+      &nbsp;&nbsp;don't include video CSS & JS
+    {{/if}}
+  </div>
+  &lt;/head&gt;<br><br>
+
+  {{yield}}
+</div>

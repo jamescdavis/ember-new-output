@@ -1,7 +1,11 @@
-{{page-title "MyApp"}}
+<button {{on 'click' this.randomize}}>Randomize product and layout</button>
 
-{{!-- The following component displays Ember's default welcome message. --}}
-<WelcomePage />
-{{!-- Feel free to remove this! --}}
+<p>Product ID: {{this.productId}}</p>
 
-{{outlet}}
+<p>Modules: {{this.modules}}</p>
+
+{{#if this.productId}}
+  <LayoutWrapper @productId={{this.productId}}>
+    <ExclaimUi @ui={{this.config}} />
+  </LayoutWrapper>
+{{/if}}
